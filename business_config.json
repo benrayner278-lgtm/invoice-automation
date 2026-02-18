@@ -1,0 +1,17 @@
+{
+  "business_name": "Northshore Digital",
+  "business_email": "billing@northshoredigital.co.uk",
+  "business_phone": "+44 7700 900123",
+  "business_address_lines": [
+    "22 Riverside Park",
+    "London",
+    "SW6 1AB"
+  ],
+  "payment_details_lines": [
+    "Bank: HSBC",
+    "Account Name: Northshore Digital",
+    "Sort Code: 40-12-34",
+    "Account Number: 12345678"
+  ],
+  "invoice_prefix": "INV"
+}

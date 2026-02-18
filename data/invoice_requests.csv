@@ -1,0 +1,10 @@
+invoice_ref,client_id,issue_date,due_days,currency,description,quantity,unit_price,vat_rate,notes,send_email
+TMP1001,C001,2026-01-10,14,GBP,January gym maintenance,1,450,0.2,Thank you for your custom,TRUE
+TMP1001,C001,2026-01-10,14,GBP,Equipment servicing,2,75,0.2,,TRUE
+TMP1002,C002,2026-01-12,30,GBP,Website hosting (Jan),1,120,0.2,,TRUE
+TMP1003,C003,2026-01-15,14,GBP,Logo design,1,300,0.0,VAT exempt,FALSE
+TMP9999,C001,2026-02-17,14,GBP,PDF test line,1,10,0.2,,TRUE
+TMP1006,C001,2026-02-17,14,GBP,PDF generation test,1,25,0.2,,TRUE
+TMP2001,C001,2026-02-17,14,GBP,PDF final test,1,40,0.2,,TRUE
+TMP3001,C002,2026-02-18,30,GBP,Monthly maintenance package,1,85,0.2,,TRUE
+TMP4001,C002,2026-02-18,30,GBP,PDF header check invoice,1,95,0.2,,TRUE
